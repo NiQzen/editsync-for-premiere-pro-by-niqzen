@@ -52,7 +52,6 @@ Prefer separate pages? Choose **Switch pages** in the settings: picking a worksp
 - Changes on a clip with keyframes go to a keyframe at the playhead
 - The keys and dials animate at 30 frames per second, with a short light effect when pressed
 
-![Stream Deck +](images/12-desk.png)
 ![Ready-made layouts](images/09-layouts.png)
 
 ## Setup
